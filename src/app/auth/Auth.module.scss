@@ -1,0 +1,17 @@
+@use '../../styles/_variables.scss' as *;
+@use '../../styles/_mixins.scss' as mix;
+
+.container { @include mix.center-page; }
+
+.card {
+  @include mix.card;
+  width: min(480px, 100%);
+  padding: 28px;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+}
+
+.title { text-align: center; margin-bottom: 14px; font-size: 24px; font-weight: 900; }
+
+.form { display: grid; gap: 16px; }
+
+.helper { color: $text-secondary; font-size: 13px; text-align: center; margin-top: -2px; } 

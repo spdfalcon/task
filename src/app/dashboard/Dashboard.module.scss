@@ -1,0 +1,12 @@
+@use '../../styles/_variables.scss' as *;
+@use '../../styles/_mixins.scss' as mix;
+
+.container { @include mix.center-page; }
+.card { @include mix.card; width: min(880px, 100%); padding: 28px; background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%); }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.left { display: flex; align-items: center; gap: 14px; }
+.title { font-size: 24px; font-weight: 900; letter-spacing: -0.01em; }
+.subtitle { color: $text-secondary; }
+.avatar { width: 56px; height: 56px; border-radius: 50%; border: 1px solid $border; overflow: hidden; }
+.actions { display: flex; gap: 10px; }
+.content { color: $text-secondary; } 
